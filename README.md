@@ -2,6 +2,8 @@
 
 **SmogSafe** is a GenAI assistant that helps Indian families get through winter smog. It reads the live air for your city, plans your day around the cleanest hours, gives advice for each person at home, and shows the real impact of every choice, with the maths visible.
 
+**Live demo:** https://smogsafe-app.onrender.com (free Render plan, so the first load can take about a minute while it wakes up)
+
 > Every winter, cities across North India cross "Very Poor" and "Severe" AQI. Most apps show a number. SmogSafe tells a family **what to do today**, **who needs extra care**, and **how much each choice actually helps**.
 
 ---
